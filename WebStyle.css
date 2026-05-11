@@ -1,0 +1,300 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+caption {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+body {
+  background-color: black;
+  font-family: monospace;
+}
+
+.space {
+  padding-top: 24px;
+}
+
+.mainPage {
+  height: 552px;
+  width: 100%;
+  padding-top: 16px;
+  align-content: center;
+  text-align: center;
+  background-image: linear-gradient(black, rgb(0, 175, 255));
+}
+
+.content {
+  margin-top: 8px;
+  padding: 16px;
+  padding-left: 72px;
+  padding-right: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: black;
+  background-color: rgba(0, 255, 255, 0.5);
+}
+
+.content h1 {
+  max-width: 320px;
+  font-size: 3rem;
+  font-weight: bolder;
+}
+
+.contentSpacer {
+  padding: 24px;
+}
+
+/* Home page */
+#myDrip {
+  width: 256px;
+  border-radius: 32px;
+}
+
+/* Hobby Page */
+.article h1 {
+  width: 500px;
+  font-size: xx-large;
+  text-align: left;
+}
+
+.article p {
+  text-align: left;
+}
+
+hr {
+  border-color: aqua;
+}
+
+.articleImg {
+  width: 360px;
+  border-radius: 32px;
+  cursor: help;
+}
+
+/* Gallery */
+.galleryCat {
+  display: flex;
+  justify-self: center;
+}
+
+.galleryCat li {
+  color: white;
+  font-weight: bold;
+}
+
+.character {
+  background-image: linear-gradient(black, rgb(0, 175, 255));
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.prop {
+  background-image: linear-gradient(black, rgb(0, 0, 0));
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 32px;
+  padding-right: 32px;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.gallery {
+  display: flex;
+  justify-self: center;
+  width: 720px;
+}
+
+.prev {
+  background-image: linear-gradient(black, rgb(0, 75, 100));
+  padding: 8px;
+  border-radius: 32px;
+  font-size: 3rem;
+  font-weight: bolder;
+  color: white;
+}
+
+.next {
+  background-image: linear-gradient(black, rgb(0, 75, 100));
+  padding: 8px;
+  border-radius: 32px;
+  font-size: 3rem;
+  font-weight: bolder;
+  color: white;
+}
+
+.carouselCharacter {
+  border-radius: 32px;
+  overflow: hidden;
+  width: 720px;
+}
+
+.carouselProp {
+  position: absolute;
+  visibility: hidden;
+  border-radius: 32px;
+  overflow: hidden;
+  width: 720px;
+}
+
+.img-wrap {
+  display: flex;
+}
+
+.img-wrap img {
+  width: 720px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.img-wrapProp {
+  display: flex;
+}
+
+.img-wrapProp img {
+  width: 720px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .mainPage {
+    height: 840px;
+    padding-top: 4px;
+  }
+
+  .content {
+    width: 100%;
+    padding: 4px;
+    padding-left: 12px;
+    padding-right: 12px;
+    display: block;
+    text-align: center;
+  }
+
+  .content h1 {
+    max-width: 128px;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    justify-self: center;
+  }
+
+  #myDrip {
+    width: 192px;
+    display: flex;
+    justify-self: center;
+  }
+
+  .article h1 {
+    width: 500px;
+    font-size: large;
+  }
+
+  .article p {
+    font-size: small;
+  }
+
+  .articleImg {
+    width: 360px;
+    justify-self: center;
+  }
+
+  .gallery {
+    width: 360px;
+  }
+
+  .prev {
+    padding: 24px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .next {
+    padding: 24px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .carouselCharacter {
+    width: 360px;
+  }
+
+  .carouselProp {
+    width: 360px;
+  }
+
+  .img-wrap img {
+    width: 360px;
+  }
+
+  .img-wrapProp img {
+    width: 360px;
+  }
+}

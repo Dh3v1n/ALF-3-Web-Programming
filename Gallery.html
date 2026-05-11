@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="WebStyle.css">
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+    <div class="space"></div>
+    <div class="mainPage">
+        <ul class="galleryCat">
+            <li><button class="character">Characters</button></li>
+            <li><button class="prop">Props</button></li>
+        </ul>
+        <div class="content">
+            <button class="prev"><</button>
+            <div class="spaceGallery"></div>
+            <div class="gallery">
+                <div class="carouselCharacter">
+                    <div class="img-wrap transition-transform duration-500 ease-in-out">
+                        <img src="img/gallery/characters/BuryaRedForest.png" />
+                        <img src="img/gallery/characters/Running.png" />
+                        <img src="img/gallery/characters/EarlyMorningTrek.png" />
+                        <img src="img/gallery/characters/Remake.png" />
+                        <img src="img/gallery/characters/HellenScene1945.png" />
+                    </div>
+                </div>
+                <div class="carouselProp">
+                    <div class="img-wrapProp transition-transform duration-500 ease-in-out">
+                        <img src="img/gallery/props/AS44RearSight.png" />
+                        <img src="img/gallery/props/Show.png" />
+                        <img src="img/gallery/props/standard.png" />
+                    </div>
+                </div>
+            </div>
+            <div class="spaceGallery"></div>
+            <button class="next">></button>
+        </div>
+    </div>
+    <div class="footer"></div>
+    <style>
+        .spaceGallery {
+            padding: 2px;
+        }
+    </style>
+    <script src="GalleryScript.js"></script>
+    <script src="WebScript.js"></script>
+</body>
+
+</html>

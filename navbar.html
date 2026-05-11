@@ -1,0 +1,83 @@
+<h2 class="f">DHEVIN TANDIONO</h2>
+<div></div>
+<ul>
+    <script src="navBarScript.js"></script>
+    <li id="nav0"><a href="Home.html">Home</a></li>
+    <li id="nav1"><a href="MyHobby.html">My Hobby</a></li>
+    <li id="nav2"><a href="Gallery.html">Gallery</li>
+    <style>
+        .navbar {
+            width: 100%;
+            position: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            color: white;
+        }
+
+        .navbar h2 {
+            font-size: x-large;
+            font-weight: bold;
+            padding-left: 24px;
+        }
+
+        .navbar div {
+            padding-left: 1px;
+            padding-right: 1px;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            padding-right: 24px;
+        }
+
+        .navbar li {
+            text-align: center;
+            width: 125px;
+            padding-top: 12px;
+            padding-bottom: 12px;
+            cursor: pointer;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        #nav0 {
+            background-image: linear-gradient(black, rgb(0, 175, 255));
+        }
+
+        #nav1 {
+            background-image: linear-gradient(black, black);
+        }
+
+        #nav2 {
+            background-image: linear-gradient(black, black);
+        }
+
+        @media (max-width: 720px) {
+            .navbar h2 {
+                font-size: medium;
+                padding-left: 6px;
+            }
+
+            .navbar ul {
+                display: flex;
+                list-style: none;
+                padding-right: 6px;
+            }
+
+            .navbar li {
+                text-align: center;
+                width: 75px;
+                padding-top: 12px;
+                padding-bottom: 12px;
+                cursor: pointer;
+                font-size: smaller;
+            }
+        }
+    </style>
+</ul>
