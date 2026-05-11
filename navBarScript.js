@@ -3,7 +3,7 @@ const nav1 = document.querySelector('.nav1');
 const nav2 = document.querySelector('.nav2');
 
 function selectTab() {
-    if (window.location.pathname.endsWith("Home.html")) {
+    if (window.location.pathname.endsWith("index.html")) {
         nav0.style.backgroundImage = 'linear-gradient(black, rgb(0, 175, 255))';
         nav1.style.backgroundImage = 'linear-gradient(black, black)';
         nav2.style.backgroundImage = 'linear-gradient(black, black)';
